@@ -1,0 +1,59 @@
+Enter source code file name: source_code.c
+Identifier : include
+Operator   : <
+Identifier : stdio
+Identifier : h
+Operator   : >
+Keyword    : int
+Identifier : main
+Special Symbol : (
+Special Symbol : )
+Special Symbol : {
+Keyword    : int
+Identifier : a
+Operator   : =
+Constant   : 206
+Special Symbol : ;
+Keyword    : int
+Identifier : b
+Operator   : =
+Constant   : 195
+Special Symbol : ;
+Keyword    : if
+Special Symbol : (
+Identifier : a
+Operator   : >
+Identifier : b
+Special Symbol : )
+Special Symbol : {
+Identifier : printf
+Special Symbol : (
+Operator   : %
+Identifier : d
+Identifier : is
+Identifier : greater
+Special Symbol : ,
+Identifier : a
+Special Symbol : )
+Special Symbol : ;
+Special Symbol : }
+Keyword    : else
+Special Symbol : {
+Identifier : printf
+Special Symbol : (
+Operator   : %
+Identifier : d
+Identifier : is
+Identifier : greater
+Special Symbol : ,
+Identifier : b
+Special Symbol : )
+Special Symbol : ;
+Special Symbol : }
+
+----- Token Count -----
+Keywords        : 5
+Identifiers     : 18
+Constants       : 2
+Operators       : 7
+Special Symbols : 19
